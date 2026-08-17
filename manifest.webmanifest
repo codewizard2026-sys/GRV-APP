@@ -1,0 +1,10 @@
+{
+  "name": "GRV Investment Services",
+  "short_name": "GRV Investments",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#173b6d",
+  "orientation": "portrait-primary",
+  "icons": []
+}
